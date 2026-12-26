@@ -66,7 +66,7 @@ export const roles = [
 export const projects = [
   {
     kicker: 'Healthcare · PCGI · Current',
-    title: 'MNK',
+    title: 'Keenova',
     headline: 'PA Re-Auth Hub and Outbound Fax Analysis',
     short:
       'A weekly batch and queueable chain finds Prior Authorizations expiring within 40 days, opens Reimbursement cases, runs eBV and syncs to ARMory, all surfaced in a real-time LWC dashboard.',
