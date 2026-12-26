@@ -111,7 +111,7 @@ a:hover,a:focus-visible{border-color:var(--line);color:var(--line)}
 'use strict';
 /* ---------- content ---------- */
 const E = [
- {id:'mnk',g:'Summits',t:'MNK',m:'Healthcare · PCGI · Current',x:.1,z:-.05,
+ {id:'keenova',g:'Summits',t:'Keenova',m:'Healthcare · PCGI · Current',x:.1,z:-.05,
   d:'PA Re-Auth Hub and Outbound Fax Analysis, healthcare work at PCGI.',tags:['Batch Apex','Queueable','Scheduled Jobs','LWC']},
  {id:'assurant',g:'Summits',t:'Assurant',m:'Modernization · 18-member team',x:-.58,z:-.4,
   d:'Visualforce to LWC modernization. 50+ pages migrated.',tags:['Visualforce','LWC']},
@@ -128,7 +128,7 @@ const E = [
  {id:'fexle',g:'Trail',t:'Fexle Services',m:'May 2022 – Jun 2025',trail:0,
   d:'Where the trail begins, May 2022 to June 2025.'},
  {id:'pcgi',g:'Trail',t:'PCGI',m:'Dec 2025 – Present',trail:1,
-  d:'The current stretch of the trail, December 2025 to the present. MNK lives here.'},
+  d:'The current stretch of the trail, December 2025 to the present. Keenova lives here.'},
  {id:'certs',g:'Base camp',t:'Certifications',m:'4 earned',x:.08,z:.86,
   d:'Four Salesforce certifications.',tags:['Platform Developer I','AI Specialist','AI Associate','Associate']},
  {id:'badges',g:'Base camp',t:'Superbadges',m:'2 earned',x:.36,z:.84,
@@ -138,7 +138,7 @@ const E = [
 ];
 const byId = Object.fromEntries(E.map(e=>[e.id,e]));
 const PEAKS = [
- ['mnk',1.0,.30],['assurant',.72,.25],['clevertap',.62,.22],['pinterest',.5,.22],
+ ['keenova',1.0,.30],['assurant',.72,.25],['clevertap',.62,.22],['pinterest',.5,.22],
  ['robotex',.46,.21],['ti',.56,.19],['sjm',.4,.2]
 ].map(([id,h,r])=>({x:byId[id].x,z:byId[id].z,h,r}));
 const WAY = [[-.9,.72],[-.55,.68],[-.4,.38],[-.33,.05],[-.18,-.08],[.0,.18],[.2,.2]];
@@ -201,7 +201,7 @@ let W=0,Hh=0,dpr=1,phone=false;
 const cam={yaw:.55,pitch:.62,zoom:1,tx:0,ty:.28,tz:0,fz:1};
 const goal={tx:0,ty:.28,tz:0,fz:1,zoom:1};
 let T=RM?10:0,last=0,raf=0,interactT=-9,dragging=false;
-let sel='mnk',hover=null,focus='mnk',focusAmt=0;
+let sel='keenova',hover=null,focus='keenova',focusAmt=0;
 const ease=t=>{t=Math.max(0,Math.min(1,t));return 1-Math.pow(1-t,3)};
 
 function resize(){
@@ -471,7 +471,7 @@ cv.addEventListener('wheel',e=>{e.preventDefault();interactT=T;
   goal.zoom=Math.max(.55,Math.min(1.5,goal.zoom*Math.exp(e.deltaY*.0012)))},{passive:false});
 
 /* ---------- boot ---------- */
-resize();select('mnk');
+resize();select('keenova');
 cam.tx=goal.tx;cam.ty=goal.ty;cam.tz=goal.tz;cam.fz=1;
 start();
 window.__terrain={get fps(){return 1000/ema},get N(){return N}};
