@@ -36,7 +36,7 @@ Chosen with Jev: isometric city (60%) in a paper-cartography palette (57%). Mode
 
 | District | Contains |
 |---|---|
-| PCGI · Now | MNK tower, current role |
+| PCGI · Now | Keenova tower, current role |
 | Fexle Quarter | Assurant, CleverTap, Pinterest, Robotex |
 | Certification Hill | the four certifications and the superbadges |
 | Tooling Works | Transaction Inspector, Scheduled Jobs Manager |
