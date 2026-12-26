@@ -63,7 +63,7 @@ export const skillGroups = [
 export const projects = [
   {
     kicker: 'Healthcare · PCGI · Current',
-    title: 'MNK',
+    title: 'Keenova',
     short:
       'PA Re-Auth Hub: a weekly batch and queueable chain finds Prior Authorizations expiring in 40 days, opens Reimbursement cases, runs eBV and syncs to ARMory, all in a live LWC dashboard. Plus an Outbound Fax Analysis engine that builds Excel reports and draft emails automatically.',
     points: [
